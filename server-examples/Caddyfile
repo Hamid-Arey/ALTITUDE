@@ -1,0 +1,35 @@
+# EXAMPLE: install this as your server's Caddyfile.
+# Replace the domain and public root, then validate and reload:
+#   caddy validate --config /etc/caddy/Caddyfile
+#   sudo systemctl reload caddy
+# Caddy obtains HTTPS certificates with working DNS and open ports 80/443.
+
+example.com {
+    # This directory contains only index.html, styles.css, main.js,
+    # site.config.js, and assets/. Keep server files outside it.
+    root * /var/www/altitude
+    encode zstd gzip
+
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy strict-origin-when-cross-origin
+    }
+
+    # Prevent accidentally copied hidden project files from being served.
+    @private path_regexp private (^|/)\.
+    respond @private 404
+
+    # handle keeps the /assets/ prefix when looking up files.
+    # A new filename refreshes a cached asset immediately.
+    handle /assets/* {
+        header Cache-Control "public, max-age=604800"
+        file_server
+    }
+
+    # Revalidate the page and editable code/settings on subsequent visits.
+    # file_server serves real files and returns 404 for missing paths.
+    handle {
+        header Cache-Control "no-cache"
+        file_server
+    }
+}

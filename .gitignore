@@ -1,0 +1,15 @@
+# Local editor and operating-system files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Private configuration and source media do not belong in a public website.
+.env
+.env.*
+!.env.example
+_originals/
+
+# Optional tools; the site itself has no dependency installation or build step.
+node_modules/
+*.log
