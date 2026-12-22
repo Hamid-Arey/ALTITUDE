@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CUSTOMIZE: also update these SEO/share values when you name your business. -->
+  <title>ALTITUDE — Aerial Photography & Cinematic Films</title>
+  <meta name="description" content="A different point of view. Aerial photography, cinematic films, and creative visual storytelling for places, people, and brands.">
+  <meta name="theme-color" content="#101411">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ALTITUDE — Above the ordinary.">
+  <meta property="og:description" content="Aerial photography & cinematic films. Perspective changes everything.">
+  <!-- Before sharing publicly, use an absolute URL on your own domain here. -->
+  <meta property="og:image" content="assets/images/hero-coast.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Classic deferred scripts also work when index.html is opened directly. -->
+  <script src="site.config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Reusable, locally embedded SVG icons. No icon library or CDN is needed. -->
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-mark" viewBox="0 0 40 40"><path d="M4 29 18 6h4l14 23h-9l-7-12-7 12Z" fill="currentColor"/><path d="m4 34 16-5 16 5-16-1Z" fill="currentColor"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="icon-orbit" viewBox="0 0 80 80"><circle cx="40" cy="40" r="25" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="40" cy="40" rx="38" ry="12" transform="rotate(-35 40 40)" fill="none" stroke="currentColor"/><circle cx="40" cy="40" r="4" fill="currentColor"/><path d="M40 0v12m0 56v12M0 40h12m56 0h12" stroke="currentColor"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#home" aria-label="Altitude home">
+      <svg class="brand-mark" aria-hidden="true"><use href="#icon-mark"/></svg>
+      <span class="brand-lockup"><span class="brand-name" data-brand>ALTITUDE</span><span class="brand-descriptor" data-descriptor>Aerial stories</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#work">Selected work</a>
+      <a href="#services">What we do</a>
+      <a href="#about">The perspective</a>
+      <a class="nav-contact" href="#contact">Let's talk <span class="contact-spark" aria-hidden="true">✳</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO: optional video is inserted here only when set in site.config.js. -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img id="hero-image" src="assets/images/hero-coast.jpg" alt="" width="2400" height="1599" fetchpriority="high">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-reticle reticle-top" aria-hidden="true"></div>
+      <!-- Appears only when a background video is configured. -->
+      <button class="motion-toggle" id="motion-toggle" type="button" hidden>Pause motion</button>
+      <div class="hero-content page-width">
+        <p class="eyebrow hero-eyebrow"><span class="tiny-cross" aria-hidden="true">+</span><span id="hero-eyebrow">A new perspective changes everything</span></p>
+        <h1 id="hero-title"><span>Above the</span><span>ordinary<span class="accent-period">.</span></span></h1>
+        <div class="hero-description"><span class="line-marker" aria-hidden="true"></span><p id="hero-description">Aerial photography & cinematic films. For places, people, and stories worth seeing differently.</p></div>
+      </div>
+      <div class="hero-bottom page-width">
+        <button class="reel-trigger" id="reel-trigger" type="button">
+          <span class="play-disc"><svg aria-hidden="true"><use href="#icon-play"/></svg></span>
+          <span><strong id="reel-label">Explore the perspective</strong><small id="reel-subtitle">A visual preview</small></span>
+        </button>
+        <a class="scroll-cue" href="#work"><span>Scroll to explore</span><span class="scroll-line" aria-hidden="true"></span></a>
+        <p class="hero-footnote">AERIAL IMAGERY.<br>GROUNDED IN STORY.</p>
+      </div>
+    </section>
+
+    <!-- A quiet editorial transition; not a carousel or a fake client logo list. -->
+    <div class="perspective-strip" aria-hidden="true"><span>Discover a different angle</span><span class="strip-star">✳</span><span>See the bigger picture</span><span class="strip-star">✳</span><span>Feel every frame</span><span class="strip-star">✳</span><span>Discover a different angle</span></div>
+
+    <section class="work-section section-space page-width" id="work" aria-labelledby="work-title">
+      <div class="section-intro reveal">
+        <div><p class="eyebrow" id="work-eyebrow">A different way to see</p><h2 id="work-title">Perspective<br><span class="muted">in motion.</span></h2></div>
+        <div class="section-aside"><p id="work-description">Wide-open spaces. Intimate details. A collection of views from somewhere a little less ordinary.</p><span class="sample-note" id="sample-note">A curated visual preview</span></div>
+      </div>
+      <div class="portfolio-toolbar reveal">
+        <span class="small-label">The selected collection</span>
+        <div class="portfolio-filters" role="group" aria-label="Filter selected work">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span id="all-count">04</span></button>
+          <button class="filter-button" type="button" data-filter="film" aria-pressed="false">Films</button>
+          <button class="filter-button" type="button" data-filter="photography" aria-pressed="false">Photography</button>
+        </div>
+      </div>
+      <p id="filter-status" class="sr-only" aria-live="polite"></p>
+      <!-- Project buttons are generated from the projects array in site.config.js. -->
+      <div class="project-grid" id="project-grid"></div>
+      <noscript><p class="noscript-note">Enable JavaScript to explore the project gallery. You can still browse the rest of this page.</p></noscript>
+      <div class="collection-footer"><span>Big views. Small details. Everything in between.</span><a class="text-link" href="#contact">Have a project in mind? <span class="link-dot" aria-hidden="true"></span></a></div>
+    </section>
+
+    <section class="services-section section-space" id="services" aria-labelledby="services-title">
+      <div class="page-width services-layout">
+        <div class="services-intro reveal"><p class="eyebrow">Considered from every angle</p><h2 id="services-title">Your vision.<br><span class="muted">New heights.</span></h2><p>From a single striking image to a story in motion. A fresh perspective, shaped around you.</p><svg class="orbit-art" aria-hidden="true"><use href="#icon-orbit"/></svg></div>
+        <!-- Native details elements support keyboard use, even without JavaScript. -->
+        <div class="services-list reveal" id="services-list">
+          <details open><summary>Aerial photography <svg aria-hidden="true"><use href="#icon-plus"/></svg></summary><div class="service-body"><p>Striking stills that reveal the scale, character, and beauty of your subject.</p></div></details>
+          <details><summary>Cinematic videography <svg aria-hidden="true"><use href="#icon-plus"/></svg></summary><div class="service-body"><p>Thoughtfully composed aerial footage that brings a location and its story to life.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-space page-width" id="about" aria-labelledby="about-title">
+      <div class="about-image-wrap reveal"><img id="about-image" src="assets/images/project-desert.jpg" alt="Golden light on the sculpted curves of sand dunes" width="1200" height="1500" loading="lazy"><div class="image-caption"><span>Find the extraordinary.</span><svg aria-hidden="true"><use href="#icon-mark"/></svg></div><span class="image-corner" aria-hidden="true"></span></div>
+      <div class="about-copy reveal"><p class="eyebrow" id="about-eyebrow">Behind the perspective</p><h2 id="about-title">A little altitude.<br><span class="muted">A lot of possibility.</span></h2><p class="about-lead" id="about-description">The best images make you feel something. A sense of scale. A moment of wonder. The urge to go somewhere new.</p><p id="about-secondary">That's the perspective we bring to every project. Combining a considered eye with the freedom of flight, we turn places into stories and a different angle into a lasting impression.</p><a class="text-link" href="#contact">Let's create something together <span class="link-dot" aria-hidden="true"></span></a></div>
+    </section>
+
+    <!-- Edit this short process directly here. No invented awards or claims. -->
+    <section class="process-section section-space" aria-labelledby="process-title"><div class="page-width">
+      <div class="process-heading reveal"><p class="eyebrow">Good stories start with a conversation</p><h2 id="process-title">From first idea to final frame.</h2></div>
+      <div class="process-grid">
+        <article class="process-card reveal"><span class="process-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="18" r="12"/><path d="m12 27-3 8 12-6M14 18h12"/></svg></span><h3>Let's imagine it.</h3><p>Tell us about your idea, your audience, and the feeling you want to create. We'll find the right angle together.</p></article>
+        <article class="process-card reveal"><span class="process-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M7 14h26v20H7zM13 14l3-6h8l3 6"/><circle cx="20" cy="24" r="6"/></svg></span><h3>Bring it to life.</h3><p>A considered plan, the right light, and room for the unexpected. We capture the moments that make your story yours.</p></article>
+        <article class="process-card reveal"><span class="process-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M8 7h24v26H8zM8 14h24M15 7v7M25 7v7m-8 7 8 5-8 5z"/></svg></span><h3>Make it memorable.</h3><p>Carefully selected, thoughtfully edited, and ready to share. Visuals with a purpose and a perspective of their own.</p></article>
+      </div>
+    </div></section>
+
+    <section class="contact-section section-space page-width" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy reveal"><p class="eyebrow" id="contact-eyebrow">Your idea. A whole new angle.</p><h2 id="contact-title">Let's make<br><span>something move.</span></h2><p id="contact-description">A place to showcase. A story to tell. Something you haven't quite put into words yet. We'd love to hear it.</p><a class="contact-email" id="contact-email" hidden></a><p class="contact-location" id="contact-location">Available for your next perspective</p></div>
+      <form class="contact-form reveal" id="contact-form">
+        <h3>Tell us what you're imagining.</h3>
+        <div class="form-row"><div class="form-field"><label for="name">Your name <span aria-hidden="true">*</span></label><input id="name" name="name" autocomplete="name" placeholder="Alex Morgan" required maxlength="120"></div><div class="form-field"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="alex@yourcompany.com" required maxlength="254"></div></div>
+        <div class="form-row"><div class="form-field"><label for="service">What do you have in mind?</label><div class="select-wrap"><select id="service" name="service"><option value="Let's explore the possibilities">Let's explore</option><option>Aerial photography</option><option>Cinematic videography</option><option>Property & places</option><option>Creative collaboration</option></select></div></div><div class="form-field"><label for="timeline">Your timeline</label><div class="select-wrap"><select id="timeline" name="timeline"><option>Just exploring</option><option>As soon as possible</option><option>Within a month</option><option>In the next few months</option><option>I have a date in mind</option></select></div></div></div>
+        <div class="form-field"><label for="message">A little about your project <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="3" placeholder="The place, the story, the big idea…" required minlength="10" maxlength="5000"></textarea></div>
+        <!-- Simple honeypot. Your optional backend must also validate submissions. -->
+        <div class="honey-field" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="form-bottom"><p id="form-note">Create a project brief you can copy and keep.</p><button class="button button-lime" id="submit-button" type="submit" disabled>Prepare inquiry <svg aria-hidden="true"><use href="#icon-plus"/></svg></button></div>
+        <div class="form-result" id="form-result" hidden><p id="form-status" role="status" aria-live="polite"></p><textarea id="brief-output" aria-label="Your prepared project brief" rows="6" readonly hidden></textarea><button class="text-link" id="copy-brief" type="button" hidden>Copy project brief</button></div>
+        <noscript><p class="noscript-note">JavaScript is needed to prepare your inquiry.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer page-width"><div class="footer-top"><a class="brand" href="#home" aria-label="Back to top"><svg class="brand-mark" aria-hidden="true"><use href="#icon-mark"/></svg><span class="brand-name" data-brand>ALTITUDE</span></a><p>A different point of view.</p><a class="footer-social" id="instagram-link" target="_blank" rel="noopener noreferrer" hidden>Instagram</a><a class="back-top" href="#home">Back to the top <span aria-hidden="true">+</span></a></div><div class="footer-bottom"><p>© <span id="year">2026</span> <span data-brand>ALTITUDE</span>. All rights reserved.</p><p>Made for the bigger picture.</p></div></footer>
+
+  <!-- Shared native dialog: accessible focus containment and Escape behavior. -->
+  <dialog class="media-dialog" id="media-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-toolbar"><p class="dialog-kicker" id="dialog-kicker">The selected collection</p><button class="dialog-close" id="dialog-close" type="button" aria-label="Close viewer"><svg aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+    <div class="dialog-media" id="dialog-media"></div>
+    <div class="dialog-details"><div><p class="eyebrow" id="dialog-category"></p><h2 id="dialog-title">A different perspective</h2><p id="dialog-description"></p></div><div class="gallery-controls" id="gallery-controls"><button type="button" id="gallery-prev" aria-label="Previous photograph">Prev</button><span id="gallery-position" aria-live="polite">1 / 1</span><button type="button" id="gallery-next" aria-label="Next photograph">Next</button></div></div>
+    <div class="media-error" id="media-error" role="status" hidden><p>This film couldn't be loaded. Please try again or get in touch about the project.</p></div>
+  </dialog>
+</body>
+</html>
